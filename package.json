@@ -1,0 +1,39 @@
+{
+  "name": "localization-demo-tests-playwright",
+  "version": "1.0.0",
+  "description": "Test automation suite for localization demo using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:lang:en": "playwright test --grep 'Language: EN'",
+    "test:lang:de": "playwright test --grep 'Language: DE'",
+    "test:lang:fr": "playwright test --grep 'Language: FR'",
+    "test:lang:nl": "playwright test --grep 'Language: NL'",
+    "test:lang:ar": "playwright test --grep 'Language: AR'",
+    "test:lang:el": "playwright test --grep 'Language: EL'",
+    "test:lang:ja": "playwright test --grep 'Language: JA'",
+    "test:lang:ko": "playwright test --grep 'Language: KO'",
+    "test:lang:uk": "playwright test --grep 'Language: UK'",
+    "test:cross-lang": "playwright test --grep 'Cross-language'",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "localization",
+    "i18n",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

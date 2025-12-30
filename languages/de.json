@@ -1,0 +1,10 @@
+{
+  "title": "Weiße Eule",
+  "description": "Eine weiße Eule ist ein prächtiges Wesen.",
+  "question": "Magst du Eulen?",
+  "language": "Sprache:",
+  "yes": "Ja",
+  "no": "Nein",
+  "yesAlert": "🦉 Großartig! Eulen sind wunderbar!",
+  "noAlert": "🦉 Das ist in Ordnung, jeder hat seine Vorlieben!"
+}

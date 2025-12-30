@@ -1,0 +1,10 @@
+{
+  "title": "Witte Uil",
+  "description": "Een witte uil is een prachtig dier.",
+  "question": "Hou je van uilen?",
+  "language": "Taal:",
+  "yes": "Ja",
+  "no": "Nee",
+  "yesAlert": "🦉 Geweldig! Uilen zijn prachtig!",
+  "noAlert": "🦉 Dat is oké, iedereen heeft zijn voorkeuren!"
+}
